@@ -9,7 +9,8 @@ int main(int argc, char **argv) {
 
   printf("  .globl main\n");
   printf("main:\n");
-  printf("  mov $%d, %%rax\n", atoi(argv[1]));
-  printf("  ret\n");
+  // for now we assert that a program's return value shall be stored
+  // in x
+  printf("  mov x %d\n", atoi(argv[1]));
   return 0;
 }
