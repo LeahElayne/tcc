@@ -8,7 +8,7 @@ static void push(void) {
 }
 
 static void pop(char *arg) {
-  printf("  pop %s\n", arg);
+  printf("  mov %s stack\n", arg);
   depth--;
 }
 
