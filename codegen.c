@@ -117,5 +117,5 @@ void codegen(Node *node) {
     assert(depth == 0);
   }
 
-  printf("  ; ret\n");
+  printf("  ; TODO implement return from main\n");
 }
