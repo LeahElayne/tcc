@@ -1,0 +1,1994 @@
+commit 90d1f7f199cc55b13c7fdb5839d1409806633fdb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Dec 7 11:50:43 2020 +0900
+
+    Make struct member access to work with `=` and `?:`
+
+commit 982041fb1c78147951e73050a6c87059f92ea4e6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 30 17:47:33 2020 +0900
+
+    Update README
+
+commit b35d148a8d8f7d9237173c70f18cd42d20f299ff
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 25 14:48:38 2020 +0900
+
+    Add __attribute__((aligned(N)) for struct declaration
+
+commit 44bea4c85a48d440bc0f704abe64eac80e9165dc
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 11:14:15 2020 +0900
+
+    Add __attribute__((packed))
+
+commit 395308c77b94fc16b146c01cc1316b9a07635686
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 23 20:57:17 2020 +0900
+
+    redefinition
+
+commit 2ed3fdafa3d2f60bd1bcdb2bc5df6c1e58c357f7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 12:14:19 2020 +0900
+
+    Add test/thirdparty/cpython.sh
+
+commit 0a5d08c8f8a72e39828e7b1910c55174e6c8dd5e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 16 15:59:56 2020 +0900
+
+    Complete stdatomic.h
+
+commit d69a11dd25a77c2b9390e54c9f9e8967456cb642
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 15 11:30:56 2020 +0900
+
+    Add _Atomic and atomic ++, -- and op= operators
+
+commit 80ea9d427c5041415b014a0a97193f1f7e0a871b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 15 11:30:56 2020 +0900
+
+    Add atomic_exchange
+
+commit ca27455b92be2ffbfe58c7ffda623cf6ec112632
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 15 11:30:56 2020 +0900
+
+    Add atomic_compare_exchange
+
+commit fb4937024db2ee06fd60ea3bb2cfc6c898646a7d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 21:18:44 2020 +0900
+
+    Add scripts to test third-party apps
+
+commit 469f159bb1adebb92ca2c9a7841466a98e6ad956
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 13:29:23 2020 +0900
+
+    Add -Xlinker option
+
+commit d1bc9a4eb0e205b10a583c347a9fe7d4bed7b813
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 21:09:17 2020 +0900
+
+    Add -Wl, option
+
+commit c8df7874c607f14eac3774680b55ab22c3aaf370
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 15:34:58 2020 +0900
+
+    Add -L option
+
+commit 4e5de36a36452ef9fe29ac55f7812f2bb9005d95
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Oct 9 15:09:17 2020 +0900
+
+    Add -shared option
+
+commit 1e9b6dd1108690f22c84af8db606fea9fb7ec2db
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Oct 9 15:06:35 2020 +0900
+
+    Add -static option
+
+commit f10bcebaa5df6bcb8e08e622ac44b0098e3133ae
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 25 21:39:08 2020 +0900
+
+    [GNU] Add #include_next
+
+commit a6c662207d38813b3dd490d81d8afe14ac99272b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Oct 5 14:27:19 2020 +0900
+
+    [GNU] Add "#pragma once"
+
+commit d48d9e5ae35b5eb1a9dcb0c07c1dba9e65bd83f3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Oct 5 14:27:04 2020 +0900
+
+    Add include guard optimization
+
+commit c0f0614e6b7647fd4703abf4c455024c2ade8cd7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 21:04:38 2020 +0900
+
+    Cache file search results
+
+commit 86785fceb169bc754efe3f29a9b63137f5c9a106
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 8 18:50:40 2020 +0900
+
+    Add -fpic and -fPIC options
+
+commit c3edffbbb06be9d586ee4f1cf678049b7d81369d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 21:03:19 2020 +0900
+
+    Add -MMD option
+
+commit 7aa72e41e6b2703b3f357507252008ebe25dc08d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 00:32:47 2020 +0900
+
+    Add -MQ option
+
+commit fb5cfe5d17fd0c0cbc0d17789c065b9bb86ba3c4
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 12:42:46 2020 +0900
+
+    Add -MD option
+
+commit db850f37a2a284bf18cea427e4676a22d83d04b8
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 12:38:21 2020 +0900
+
+    Add -MT option
+
+commit 57c1d4ec0290d49fa1e954ff3e7a51e24d71a3a1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 12:30:30 2020 +0900
+
+    Add -MP option
+
+commit 95d5a46234f98f3793c965bebe036361cbb1978e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 12:27:27 2020 +0900
+
+    Add -MF option
+
+commit d0c4667b6bccf35ddf069c777689cd18c6a632b3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 19:34:07 2020 +0900
+
+    Add -M option
+
+commit f6944133d211ec6fb71c41f118905e16a752135b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 22:55:50 2020 +0900
+
+    Use hashmap for keyword lookup
+
+commit 655954e301621737988a4fa0a2c72ffc24285c8d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 11:13:22 2020 +0900
+
+    Use hashmap for block-scope lookup
+
+commit 30520e5a7c73a6613cfcef38d72058e7cccde1f4
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 2 01:32:00 2020 +0900
+
+    Use hashmap for macro name lookup
+
+commit 0aad326f3550b3d4c499d4078fcc65cc2dbf7626
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 2 01:30:29 2020 +0900
+
+    Add string hashmap
+
+commit f0c98e0d590ffae286a8a4847c91212c734be8e3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 13:23:53 2020 +0900
+
+    [GNU] Treat labels-as-values as compile-time constant
+
+commit 4f165ec60baa74f244d0a7c9b64c4bb3cbb76173
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 12:26:27 2020 +0900
+
+    [GNU] Support labels-as-values
+
+commit 3d5550e29a92708613c3a351c0857aea90e147a5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 15:39:38 2020 +0900
+
+    [GNU] Support array range designator
+
+commit d90c73b6058af4b22a4edd610713f75b2478e356
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 12:51:05 2020 +0900
+
+    [GNU] Support case ranges
+
+commit e0bf168041ef60687b5d4454a93fc78c4f3acc48
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 29 10:37:53 2020 +0900
+
+    Add long double
+
+commit d56dd2f46e4049f017eae0dc99b2d16e78b88bee
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 25 14:47:43 2020 +0900
+
+    Recognize .a and .so files
+
+commit 8d130ab93f65f7ef79839aba87459e4f9507ba39
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 10 15:51:47 2020 +0900
+
+    Emit size and type for symbols
+
+commit c32f0e21e71f43e64a7b98c9d96d4c513d42ba37
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 21:00:04 2020 +0900
+
+    Add -s option
+
+commit bc2527944a83c1bc951a429530f39e93dc5235b2
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 25 11:02:38 2020 +0900
+
+    Add -l option
+
+commit b0109a30c9fa24fedcb4d79bb17788e7ed228636
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 25 13:44:53 2020 +0900
+
+    Do not define __STDC_NO_VLA__
+
+commit 2fa8f489f3a852bd5bb17e023fdc5ea3a606100d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 25 09:34:41 2020 +0900
+
+    Support sizeof(typename) where typename is a VLA
+
+commit 07f901057f5c6aa77c0f15f7a22dc0b88923c227
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 22:27:13 2020 +0900
+
+    Add pointer arithmetic for VLA
+
+commit e8667afd08ecbf7c9b05beb4ff399959d9722ff9
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 14:44:12 2020 +0900
+
+    Add sizeof() for VLA
+
+commit 77275c546a5340f94ad011cd759ef162bc714ba6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:59:38 2020 +0900
+
+    Add alloca()
+
+commit 4064871212049d82af3632941d15e6a0757ebc3c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Sep 28 22:59:52 2020 +0900
+
+    Make -E to imply -xc
+
+commit ee0a951b30646023ccc9a144afb4b380bf8d09b1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 21:43:35 2020 +0900
+
+    Add -x option
+
+commit 8f5ff07dc08d258209adf60ed8e796efa7b7a476
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 20:53:13 2020 +0900
+
+    Add -include option
+
+commit b3772845bd07fb695ca6b6e67ad7640776ae0f6c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Sep 7 10:02:10 2020 +0900
+
+    Add thread-local variable
+
+commit 6d344ed9459bd0328de53a58505a397d92cb0c8a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 19 17:24:16 2020 +0900
+
+    Add -fcommon and -fno-common flags
+
+commit 85e46b1071b54649740b35df939f32ed188c0e13
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:29:15 2020 +0900
+
+    Add tentative definition
+
+commit 1b99badce48083c5fa6b8b5872e899c7d1a47f9a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 15 20:06:23 2020 +0900
+
+    Add offsetof
+
+commit 11fc259b01c4a855e53ffdb2b86c1030f9c18586
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 20:50:36 2020 +0900
+
+    Add -idirafter option
+
+commit 6a2dc5a48a75b65aa2e3f606d195ef0fef3c4442
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 2 10:04:55 2020 +0900
+
+    Use __attribute__((format(print, ...))) to find programming errors
+
+commit e5f4ca90fd2bf950189c98ed7f1873c9f35131f3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 10:49:25 2020 +0900
+
+    Do not emit static inline functions if referenced by no one
+
+commit 31087f8d4bbc06e5bec44cb14cab3a922b5e4855
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 12:54:07 2020 +0900
+
+    Handle inline functions as static functions
+
+commit a2535163e232cd547b14960bf4232305d239741d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 23:50:52 2020 +0900
+
+    Add basic "asm" statement
+
+commit e28a612e9c2293182a83d5a7c6f48129455ce951
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 15:58:54 2020 +0900
+
+    [GNU] Add ?: operator with omitted operand
+
+commit aee7891acb3e653dcfb10ec4172ae4d099ebf034
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Jul 24 21:43:48 2020 +0900
+
+    [GNU] Allow sizeof(<function type>)
+
+commit 1faab48ecf83d31a4fd781f10f6f00acb681d2dd
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Jul 24 16:18:03 2020 +0900
+
+    Add _Generic
+
+commit 1433b404d68f9fe314ae2955d0988dd74e5ecb92
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 6 21:06:56 2020 +0900
+
+    [GNU] Add __builtin_types_compatible_p
+
+commit 7d80a5136d1b2926dd0776c51896c40723c518c5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Jul 23 19:29:25 2020 +0900
+
+    Add typeof
+
+commit 007e526ec50bde4b366d0927ad20d9cd4ac53abf
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 01:28:04 2020 +0900
+
+    [GNU] Support GCC-style variadic macro
+
+commit 74ec9f6f3964d4beaa3970bd99c8660f958b694e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 22:09:33 2020 +0900
+
+    Ignore #pragma
+
+commit 083c27559e5d8fce9c3b588fc4c01769ca9dd10d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Jul 23 14:28:33 2020 +0900
+
+    [GNU] Handle ,##__VA_ARG__
+
+commit 338144869fa82097d7767a032cbaac616ba0cd01
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Jul 23 13:25:15 2020 +0900
+
+    Add __VA_OPT__
+
+commit 3a10c8aa44250e51dfe33e50b3121d6061faee4b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 20 22:24:20 2020 +0900
+
+    [GNU] Add __BASE_FILE__ macro
+
+commit 922604ae1e29fd1283fcc557e294a7272116c094
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Jul 22 21:48:49 2020 +0900
+
+    [GNU] Add __TIMESTAMP__ macro
+
+commit aaf20fb96eaf21ead775fde6bad00d8e71650b5a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Jul 22 22:16:01 2020 +0900
+
+    [GNU] Add line marker directive
+
+commit c61c0d00252a8704ff2731f6a57bad3657b84170
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Jul 22 19:45:03 2020 +0900
+
+    Add #line
+
+commit 37998be0c183508e54f10f57d63d87e6e7eb0607
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Jul 20 14:00:00 2020 +0900
+
+    Improve error message for multibyte characters
+
+commit 95eb5b01b30b24d68cbeb3991f65c617fc2a35cb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Jul 19 17:19:50 2020 +0900
+
+    Handle struct designator for anonymous struct member
+
+commit 31dc1dfa211ee27e74907ce3aa3986401dcedb82
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 15 17:01:54 2020 +0900
+
+    Add union designated initializer
+
+commit 67f5834378660abf271722a16294a634106d047e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Oct 6 13:09:15 2020 +0900
+
+    Add struct designated initializer
+
+commit 691c4fac1529eaf1d825ca6093800912a4df3c91
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Jul 24 01:51:45 2020 +0900
+
+    [GNU] Allow to omit "=" in designated initializers
+
+commit 835cd24b2c4598ee784d8bfd1c0427bfa948b947
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 16:07:43 2020 +0900
+
+    Allow array designators to initialize incomplete arrays
+
+commit c618c3b582de1d0b10b334a4f2ba6b85d5128940
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 18 14:12:32 2020 +0900
+
+    Add array designated initializer
+
+commit 2b2fa25507cdc491d2b5dafb2c4b5e33158b996a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Oct 15 14:21:45 2020 +0900
+
+    Skip UTF-8 BOM markers
+
+commit 238277714ddc407f966f3c503e13a114d6a91630
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Oct 4 14:58:00 2020 +0900
+
+    Allow to concatenate regular string literals with L/u/U string literals
+
+commit adb8b988897758d0d4f74dcd9129bff0831634ae
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Jul 19 20:28:46 2020 +0900
+
+    [GNU] Accept $ as an identifier character
+
+commit 0e5d250ebfd29845c8c26b0ad63379994a2b8560
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon May 4 16:53:48 2020 +0900
+
+    Allow multibyte UTF-8 character in identifier
+
+commit e4491b811510d08f880d0f9c7553ecfd18635469
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Jul 8 13:01:34 2020 +0900
+
+    Define __STDC_UTF_{16,32}__ macros
+    
+    These predefined macros indicates that our u and U chars/strings
+    are UTF-16 and UTF-32-encoded, respectively.
+
+commit 6adba75af879d8ac2bc43a7337b02e64d10e60f1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Jul 7 14:04:36 2020 +0900
+
+    Add UTF-32 string literal initializer
+
+commit 36230e0827ca33a9b09ea5aa7b06e170fd188ca1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Jul 7 14:04:36 2020 +0900
+
+    Add UTF-16 string literal initializer
+
+commit cae061af2b65ad0962fb4b6fe3b55abe2f3a5bf8
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Jul 5 20:49:58 2020 +0900
+
+    Add wide string literal
+
+commit c467ee665de0c385170850ecc895add04b52b8a3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 19:57:36 2020 +0900
+
+    Add UTF-32 string literal
+
+commit 9cabe1f204a8a6139e8b072dfd6f0a15275ad25f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 19:56:56 2020 +0900
+
+    Add UTF-16 string literal
+
+commit 57b21fe90296c867888d7c8c60d243bc254a39d7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 27 19:47:36 2020 +0900
+
+    Add UTF-8 string literal
+
+commit 2dac3afece31c27bf773efbc1f30c6a67088d3b6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Jul 6 18:59:25 2020 +0900
+
+    Add UTF-32 character literal
+
+commit 454618cd15c2c87d9f5a6a6727e1b09a8e22a799
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 27 19:46:47 2020 +0900
+
+    Add UTF-16 character literal
+
+commit a57c661d46d9523bed01ad1b074f7a78d9e94ca3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed May 6 18:47:42 2020 +0900
+
+    Accept multibyte character as wide character literal
+    
+    On most Unix-like systems, wide character literal is 32-bit long
+    and encodes a Unicode code point. On Windows, that is 16-bit
+    long and encodes a UTF-16 code unit. Clearly, there's a portability
+    issue here. Personally I've never used wide characters in my code
+    as I didn't find it useful.
+    
+    Being said that, some header files contain wide character literal,
+    so we need to support that so that chibicc can include such files.
+    
+    We assume that source files are always encoded in UTF-8.
+
+commit c31886aa7a52fd8639e09bbdf8ac8ea854c313f6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 11:56:24 2020 +0900
+
+    Add \u and \U escape sequences
+
+commit 74bcec5b22a601451fac9d0878003d04205abca6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Jun 10 01:30:16 2020 +0900
+
+    Canonicalize newline character
+
+commit 0e77f3dff8b44547da4639c9609c216c9c896fa5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Jun 9 01:40:02 2020 +0900
+
+    [GNU] Add __COUNTER__ macro
+
+commit e27417fcde500f6c01ce0dbee57a1af137510a09
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun May 17 13:34:36 2020 +0900
+
+    Add __DATE__ and __TIME__ macros
+
+commit c3075b3030c0488df1e7aa9f600da0f66072186b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 23 11:48:16 2020 +0900
+
+    Add anonymous struct and union
+
+commit 9c36dd727c736dc3a3ffa6ce7ce473966d802068
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon May 11 20:21:17 2020 +0900
+
+    Make "main" to implicitly return 0
+
+commit 5257ee0f202a5f9c4e5bcb576646cefe70f3ae91
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun May 10 20:15:32 2020 +0900
+
+    Make an array of at least 16 bytes long to have alignment of at least 16 bytes
+    
+    Quote from AMD64 System V ABI: "An array uses the same alignment as
+    its elements, except that a local or global array variable of length
+    at least 16 bytes or a C99 variable-length array variable always has
+    alignment of at least 16 bytes."
+
+commit 2c91da54dff93a365feec5a34f8eaeccca3e3a70
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun May 10 14:47:10 2020 +0900
+
+    Turn on -Wall compiler flag and fix compiler warnings
+
+commit b1fdddff1523d2ca7bab4050434499d3a5ac39a1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 11:46:32 2020 +0900
+
+    Ignore -O, -W and -g and other flags
+
+commit 2bdc6b800c1dbe6db584b91046785d4c48c41fb2
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 11:45:59 2020 +0900
+
+    Write to an in-memory buffer before writing to an actual output file
+    
+    We don't want to leave a partial assembly output if the compiler
+    fails during compilation.
+    
+    Technically speaking, there's still a risk of leaving a partially-
+    written output file if the compiler dies during file copy. To fix
+    that, we have to write to a temporary file in the same filesystem as
+    the final output file and rename the temporary file to atomically
+    replace the output file. We don't do that in this patch for the sake
+    of succinctness, though.
+
+commit c302a969d8217ab46113d494b8cd773cf057193d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 23 12:38:17 2020 +0900
+
+    Do not allow to obtain an address of a bitfield
+
+commit 17ea802ceaa76f55726488379959a983f891f631
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 23 11:47:16 2020 +0900
+
+    Handle zero-width bitfield member
+
+commit 54c2b3b18fb80235ad9ee53cac3966e8aad9e12a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 23:50:05 2020 +0900
+
+    Handle op=-style assignments to bitfields
+
+commit 441a89b80babf98d3feb13e4594ee01eb6cc4dd5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 6 21:06:15 2020 +0900
+
+    Support global struct bitfield initializer
+
+commit cc852fe99d0acfc6d547b36c75ff85e90975ad36
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 23:36:12 2020 +0900
+
+    Add bitfield
+
+commit be8b6f6d31f0c73c2aabffdf2794f20c69567cdb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 11:09:32 2020 +0900
+
+    Add -U option
+
+commit fc69f5c6f9b3aeb5d6ee61353f0ed0df28f954c5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 28 01:34:10 2020 +0900
+
+    Add -D option
+
+commit 3f2c2d5bca4f4506e0ab0b03959d96be427fa672
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 27 19:45:12 2020 +0900
+
+    Tokenize numeric tokens as pp-numbers
+
+commit e0b5da3b395e46bbc2e377a59d5cba33206288a9
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 23 17:18:49 2020 +0900
+
+    Dereferencing a function shouldn't do anything
+    
+    This is an oddity in the C spec, but you can apply the unary `*`
+    operator to a function as many times as you want. `*x` and `x`
+    means exactly the same, given that `x` is a function.
+
+commit 603de502fd8bad750d48aaf9a66c547e5ca04c2a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 18:37:15 2020 +0900
+
+    Add va_copy()
+
+commit b6d3cd00df7d0496fca2af2c34e72ab3e6af4028
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 18:27:31 2020 +0900
+
+    Allow variadic function to take more than 6 parameters
+
+commit d7bad961146b9f2fd918f05fd59a50f3f65bf325
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:57:15 2020 +0900
+
+    Allow to define a function returning a struct
+
+commit c72df1c9be535bdfd5b46609996bf1eaf540aced
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 23:16:53 2020 +0900
+
+    Allow to call a fucntion returning a struct
+
+commit d63b1f410a7aa3d308d0620d640f417a87b0c838
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Jul 31 12:12:43 2020 +0900
+
+    Allow struct argument
+
+commit 5e0f8c47e3bd91f589710a28f09b718d4a0ec6f3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 23:14:58 2020 +0900
+
+    Allow struct parameter
+
+commit 9021f7f5decea3e7954f138e9bac4cfea26292be
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Jul 30 12:48:20 2020 +0900
+
+    Support passed-on-stack parameters
+
+commit b29f0521025c95ff331ddb58258b1083f8efd9ff
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 22:59:31 2020 +0900
+
+    Support passed-on-stack arguments
+
+commit 12a9e7506c092fcbab8852db85c3aebefc8a8c81
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 18:49:29 2020 +0900
+
+    Self-host: including preprocessor, chibicc can compile itself
+
+commit 5322ea8495d70be81a6b80f7a88850b85bfba240
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 16 14:27:35 2020 +0900
+
+    Add va_arg()
+
+commit 7cbfd111d38b70110c9adcdfdae86d07995ae534
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 18:58:41 2020 +0900
+
+    Add stdarg.h, stdbool.h, stddef.h, stdalign.h and float.h
+
+commit 7746e4ee0b254da6311202c7db3d2fddd4c6a52c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Jul 20 19:24:56 2020 +0900
+
+    Recognize wide character literal
+    
+    For now, L'' is equivalent to ''.
+
+commit ab4f1e1e197ecae40299b99dc00b1c92a4a3cb28
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Apr 26 10:11:02 2020 +0900
+
+    Concatenate adjacent string literals
+
+commit 82ba010c764d3dc4d0f72a9ee5a6d6f72780e75f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:56:28 2020 +0900
+
+    [GNU] Add __FUNCTION__
+
+commit ba6b4b63751ed65f2fcd74965d2b337a1a65752b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:55:28 2020 +0900
+
+    Add __func__
+
+commit dc01f94900a9cabf40bb6ec2c5be8b4665c30eda
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 2 06:55:07 2020 +0900
+
+    Add __VA_ARGS__
+
+commit 6f17071885b98ac5dcdcc0b233ff204150a6826c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 18:57:54 2020 +0900
+
+    Add __FILE__ and __LINE__
+
+commit 5f5a8507ff2f2509c27ac1a196fd1874345e5e95
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Apr 1 23:54:33 2020 +0900
+
+    Add predefine macros such as __STDC__
+
+commit e7fdc2e3f1d20d38ad61f6cb87e72c613b7696c7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Apr 1 20:46:47 2020 +0900
+
+    Add #error
+
+commit a939a7a90638631c296dfb63d857b24555b25327
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 20:42:21 2020 +0900
+
+    Add default include paths
+
+commit a1dd6213c85dfa6f36f74fd00ade09ed9fa3e467
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 25 23:18:32 2020 +0900
+
+    Add -I<dir> option
+
+commit d85fc4ffcfb8875aa191481e5c153a1e07066f8e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 18:57:20 2020 +0900
+
+    Add #include <...>
+
+commit b33fe0ea828e6a8ff3ec2d8bd5845da2b337afa5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Mar 31 22:27:38 2020 +0900
+
+    Support line continuation
+
+commit 8075582c21496530e3b1847f5bad11c42941066e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 02:33:01 2020 +0900
+
+    Preserve newline and space during macro expansion
+
+commit a8d76ad435891deee9deebbc3a825062fd6cd45a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Mar 31 22:16:56 2020 +0900
+
+    Replace remaining identifiers with 0 in macro constexpr
+
+commit 5cb2f89e6a49cac8ddb16f46df92c31fa2507b9a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 31 16:50:58 2020 +0900
+
+    Add defined() macro operator
+
+commit 769b5a0941694ccdcfe61528053c3d93cb53de80
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 18:54:12 2020 +0900
+
+    Use chibicc's preprocessor for all tests
+
+commit 8f561aed9b7a47c38afd8c1cc75bc9a700ae97b5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 01:05:28 2020 +0900
+
+    Add macro token-pasting operator (##)
+
+commit 8f6f7925a04ca070167a38b8952a1a0bb7b63d23
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 01:04:23 2020 +0900
+
+    Add macro stringizing operator (#)
+
+commit 1313fc6d3a77cedbca18fa0ffee1a86d0903ad7f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 31 16:48:29 2020 +0900
+
+    Do not expand a token more than once for the same funclike macro
+
+commit c7d7ce0f0cbd5869259a3365211ab92126a27ff6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 22:18:02 2020 +0900
+
+    Allow parenthesized expressions as macro arguments
+
+commit dd4306cdd8158f76f094fc699530311228536adb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Mar 30 10:39:35 2020 +0900
+
+    Allow empty macro arguments
+
+commit b9ad3e43cf7479712972514aa3f2c55a0f650f76
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Mar 30 10:37:44 2020 +0900
+
+    Add multi-arity funclike #define
+
+commit dec3b3fa02ffb343c37f82d36ae02be6bb30eb03
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 10:45:03 2020 +0900
+
+    Add zero-arity funclike #define
+
+commit 1f80f581e517ae4a5df6ab38af48a0d2a1089c73
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 17:18:31 2020 +0900
+
+    Add #ifdef and #ifndef
+
+commit acce00228b842af35df5af8c97398765a386ab1e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 15:47:50 2020 +0900
+
+    Do not expand a token more than once for the same objlike macro
+
+commit 2651448084a56dd0b960989798772e71e12e6c30
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 20 19:36:49 2020 +0900
+
+    Expand macros in the #if and #elif argument context
+
+commit 9ad60e41d512158d942d1bf3808682ede6ef5118
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 18:23:33 2020 +0900
+
+    Add #undef
+
+commit 97d33ad3bdc21c26356253046902d4b166bd115b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 13:29:48 2020 +0900
+
+    Add objlike #define
+
+commit e7a1857a31fc0c0012773c021639a6297f5b208f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 29 08:51:06 2020 +0900
+
+    Add #elif
+
+commit c6e81d22f8189cd7bfcfcc33e4ac462529418192
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Mar 30 09:57:07 2020 +0900
+
+    Add #else
+
+commit aa570f3086ce3e2c5ac8bf6107c051fed5aabf89
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Mar 30 09:54:47 2020 +0900
+
+    Skip nested #if in a skipped #if-clause
+
+commit bf6ff928ad17d98d07f68f619e6cbe29829d0a20
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 20 19:36:36 2020 +0900
+
+    Add #if and #endif
+
+commit d138864a2a99849e43d81ca071b7a799edc0e65a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 20 21:37:02 2020 +0900
+
+    Add -E option
+
+commit ec149f64d2f5c41a2080c0b4e42e4ef64444b382
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Apr 21 10:46:26 2020 +0900
+
+    Skip extra tokens after `#include "..."`
+
+commit d367510fcc1396fa252c4b87439c2f9fcd0abbe7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 19:24:23 2020 +0900
+
+    Add #include "..."
+
+commit 146c7b3dd47bb65da2da86cce7f4d75d8efa157d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Mar 30 09:30:06 2020 +0900
+
+    Add the null directive
+
+commit 1e1ea39dadd0035443f1d15c651deaf979341879
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 09:41:59 2020 +0900
+
+    Add a do-nothing preprocessor
+
+commit 8b726b54893e11427533fcceb7206b97c25f50a6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 19 20:36:26 2020 +0900
+
+    Run "ld" unless -c is given
+
+commit b833cd0f297ba7979c23cff1b88c27beb4f2f737
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 18 09:16:57 2020 +0900
+
+    Accept multiple input files
+
+commit 140b43358c33fb5e9f86789541dbca306bb64fcc
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Oct 8 14:34:23 2020 +0900
+
+    Run "as" command unless -S is given
+
+commit f3d96136f292dea83fd760098d189a6884f59eb0
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 15 22:30:28 2020 +0900
+
+    Split cc1 from compiler driver
+
+commit 53e81033ce18fd94fcdcde9010b7c9d41f30aa2c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Sep 2 20:11:28 2020 +0900
+
+    Add usual arithmetic conversion for function pointer
+
+commit c5953ba1328fa86f906406843eb9f23cd596ef04
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 31 21:28:53 2020 +0900
+
+    Decay a function to a pointer in the func param context
+
+commit d06a8ac6e6120861c9c79acb15b9a18693e4ee47
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 18:50:56 2020 +0900
+
+    Add function pointer
+
+commit 5d15431df1abab3a5cf596fabe0a77c030a10791
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 24 12:08:12 2019 +0900
+
+    Add stage2 build
+
+commit 9bf96124ba1e0cb95f491bd0c91d4e9c7a9850da
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 26 14:51:06 2020 +0900
+
+    Add "long double" as an alias for "double"
+
+commit ffea4219b1f4ebe7c06cecc6c221cb0aab3a03ea
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri May 1 19:30:17 2020 +0900
+
+    Add flonum constant expression
+
+commit e452cf721511dbf0d7f8c8f469f2dd67d8a5ee93
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri May 1 17:36:12 2020 +0900
+
+    Support variadic function with floating-point parameters
+
+commit 8b14859f63a8389882bdb9330de592a112affa18
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 30 23:33:27 2020 +0900
+
+    Implement default argument promotion for float
+
+commit c6b30568b407e7b60b6fc2929801669434e4f91a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 22:47:31 2020 +0900
+
+    Allow to define a function that takes/returns flonums
+
+commit 8ec1ebf176b88522fc4ec3980d20c78e13fdd526
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 22:46:16 2020 +0900
+
+    Allow to call a function that takes/returns flonums
+
+commit 0ce109302715f8186b90671a53517a63a2741022
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 15:58:36 2020 +0900
+
+    Handle flonum for if, while, do, !, ?:, || and &&
+
+commit 83f76ebb66712a2560b2993e92265b574b1ab7ed
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 22 18:29:17 2020 +0900
+
+    Add flonum +, -, * and /
+
+commit cf9ceecb2f8cad2fb694b15c14ca1cf98e9524e7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Sep 22 18:28:37 2020 +0900
+
+    Add flonum ==, !=, < and <=
+
+commit 29de46aed47e5308db9a0aef6e13610dea8fb389
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 12 14:47:47 2020 +0900
+
+    Add "float" and "double" local variables and casts
+
+commit 1e57f72d8adf15937856a3ca3ca0e16ccb37421e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 27 19:43:03 2020 +0900
+
+    Add floating-point constant
+
+commit 1fad2595d6fa67e57cd795d4faac4306e42e72c5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:28:20 2020 +0900
+
+    Allow to omit parameter name in function declaration
+
+commit 93d12771d009924fb598b088dc4bd9b67fd9a09a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 31 09:58:42 2020 +0900
+
+    Ignore "static" and "const" in array-dimensions
+
+commit b77355427575385b6f0b6c0a914600b79b4e4412
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 01:22:17 2020 +0900
+
+    Ignore const, volatile, auto, register, restrict or _Noreturn.
+
+commit 7ba6fe8d94af2a232a9da82b815502513f52e465
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Mar 26 21:20:24 2020 +0900
+
+    Handle unsigned types in the constant expression
+
+commit 6880a39d2a5aec8e5ed32c276109936ed503d0bb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 11 21:29:12 2020 +0900
+
+    When comparing two pointers, treat them as unsigned
+
+commit 8b8f3de48bba31ccfa84e3573075b2125bc130c3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Mar 24 22:18:59 2020 +0900
+
+    Use long or ulong instead of int for some expressions
+
+commit aaf10459d93fb6c0f4539cb792c02a8d15cb0299
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 21 16:17:40 2019 +0900
+
+    Add U, L and LL suffixes
+
+commit 34ab83bdf49a23a47bc90354a5a4d22686d8d92a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 28 23:29:49 2020 +0900
+
+    Add unsigned integral types
+
+commit 3f59ce79554fcbccd15d42ff4b4ddb91812c7045
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Oct 6 17:08:59 2020 +0900
+
+    Add `signed` keyword
+
+commit 197689a22b38df2ced90e03117914a2248238c20
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 14:29:06 2020 +0900
+
+    Check the number of function arguments
+
+commit 754a24fafcea637cab8bc01bb2702069109a0358
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 25 11:48:44 2019 +0900
+
+    Add va_start to support variadic functions
+
+commit 58fc86137c23adc3d98be40117087c645a9d7e4e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:24:13 2020 +0900
+
+    Allow to call a variadic function
+
+commit dcd45792264795a32f19581a904dda8bf6d3ad06
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 16:25:46 2020 +0900
+
+    Handle a function returning bool, char or short
+    
+    x86-64 psABI says that only the least significant 8 bits are
+    significant if RAX has a return value of a function returning bool.
+    Likewise, it looks like only the least significant 1 or 2 bytes
+    are guaranteed to have a correct value for char and short return
+    values, respectively.
+
+commit 6a0ed71107670b404af04bc20a2461165483f390
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 13 16:25:34 2020 +0900
+
+    Align stack frame to 16 byte boundaries
+
+commit ee252e6ce79d752526504cf034fd41f070191824
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 24 16:09:46 2019 +0900
+
+    Add do ... while
+
+commit eb85527656f77b9532f3a78cefde7a2eb739189e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:21:12 2020 +0900
+
+    Add static global variables
+
+commit 30b3e216cd4eca3b8a13cb0a0613f053ac1d4925
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 22:01:34 2020 +0900
+
+    Add return that doesn't take any value
+
+commit 127056dc1de6ddad280f6cf09cb15538dca22f43
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 24 07:45:14 2019 +0900
+
+    Add compound literals
+
+commit 319772b42ebc2311a56ef54e1e9a60c5583971b1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 14:41:55 2020 +0900
+
+    Add static local variables
+
+commit 310a87e15e98bb5abfd86ea7bb2a1cca1f5243c7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 08:09:59 2020 +0900
+
+    [GNU] Allow a variable as an operand of _Alignof
+
+commit 9df51789e7fd36fc1580bcd80676f9bcc4e24be1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:20:55 2020 +0900
+
+    Add _Alignof and _Alignas
+
+commit 27647455e4cb7db1545a7b69c3a324aa025a471a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 18:08:32 2020 +0900
+
+    Handle extern declarations in a block
+
+commit 006a45ccd475296ee19ec87891523d89ce3f2f24
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:27:22 2020 +0900
+
+    Add extern
+
+commit 157356c769d777b1721da8218724608081137fe2
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 19 17:16:58 2020 +0900
+
+    Align global variables
+
+commit 7a1f816783064a12156807fe0a4d760c2e212d4e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 20 08:30:43 2019 +0900
+
+    Accept `void` as a parameter list
+    
+    `foo(void)` indicate that function foo does not take a parameter.
+
+commit cd688a89b8a57e9614f278e29a9267709494d236
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 16:16:00 2020 +0900
+
+    Allow to initialize struct flexible array member
+
+commit 824543bb2f2b2e4f445d8c58b32f53bf1eec63ce
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 20 16:11:55 2020 +0900
+
+    Add flexible array member
+
+commit 3d216e3e06eee7ea3679503867a619c28458e8a7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 19 17:15:03 2020 +0900
+
+    Emit uninitialized global data to .bss instead of .data
+
+commit fde464c47cb69e030b58d8d204a508d6babd3e09
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Oct 6 13:08:41 2020 +0900
+
+    Allow extraneous comma at the end of enum or initializer list
+
+commit a58958ccb40a127a83e3383ef3887e4721352238
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 16 22:57:32 2020 +0900
+
+    Allow extraneous braces for scalar initializer
+
+commit efa0f3366ddb914cc29f96fcdf10f99ded61775c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 19 06:53:50 2019 +0900
+
+    Allow parentheses in initializers to be omitted
+
+commit 1eae5ae3678d079efc7d2807f10439e53932f811
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Jul 20 23:53:12 2020 +0900
+
+    Handle union initializers for global variable
+
+commit eeb62b6dd547da5742f3ed74f8c8ae534d883dd9
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 18 20:35:17 2019 +0900
+
+    Add struct initializer for global variable
+
+commit bbfe3f4369e1dd2266b827c81d7d9078ab1d301f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:26:34 2020 +0900
+
+    Add global initializer for scalar and string
+
+commit 483b194a80e904c11c5c6d855303596145adacee
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Jul 20 23:23:27 2020 +0900
+
+    Handle union initializers for local variables
+
+commit aca19dd35027a12e245bfa52e6a98968e0cd2a9c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Jul 9 22:05:46 2020 +0900
+
+    Allow to initialize a struct with other struct
+
+commit e9d2c46ab3cc8b8518df289a4fc24a9e3fc9b3fe
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 18 17:56:36 2019 +0900
+
+    Handle struct initializers for local variables
+
+commit 5b955336032881edf835a50fb63f9581af1efd73
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 14:39:22 2020 +0900
+
+    Allow to omit array length if an initializer is given
+    
+    So that you can write something like `int x[] = {1, 2, 3}`
+    instead of `int x[3] = {1, 2, 3}`.
+
+commit 0d717373cc9e247fc6f6a0e02b0bbd424f0d70b0
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 18 16:34:39 2019 +0900
+
+    Add string literal initializer
+
+commit a754732c046939cd87ac9fc8e9483ae9b3369449
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 16 23:34:05 2020 +0900
+
+    Skip excess initializer elements
+
+commit ae0a37dc4b39018a95616836ae4aaf4c8bfd779b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 18 13:36:43 2020 +0900
+
+    Initialize excess array elements with zero
+
+commit 22dd560ecf06e9ac4a4c1be33be74bac7924f06a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 18 12:01:02 2019 +0900
+
+    Support local variable initializers
+
+commit 79f5de21eb706ea5486fd682a83ffbde7e4d16a9
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 17 10:38:20 2019 +0900
+
+    Add constant expression
+
+commit 447ee098c51f6f615ef560b35d429f32f0cb5a35
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 17 10:27:35 2019 +0900
+
+    Add ?: operator
+
+commit d0c0cb74b21f431c62f7eeb8dbc0d6e14c1eff14
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:23:22 2020 +0900
+
+    Add <<, >>, <<= and >>=
+
+commit 044d9ae07ba700c52d8342e4eee26e07eea11619
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 15 16:43:24 2019 +0900
+
+    Add switch-case
+
+commit 3c83dfd8af045ae6923d4ccb3a3a5a50f4012346
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 21:59:19 2020 +0900
+
+    Add continue statement
+
+commit b3047f2317b74f19fb44dfe5e577d586d93dfa3c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 15 13:48:41 2019 +0900
+
+    Add break statement
+
+commit a4be55b333c9f712c334aac81e7ef4e076c2bc9b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 16:44:12 2020 +0900
+
+    Resolve conflict between labels and typedefs
+
+commit 6116cae4c4b98ef9ed55736f3a6c1d872de97767
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 12:27:21 2020 +0900
+
+    Add goto and labeled statement
+
+commit 61a10551209a0d3770449862152e1b73b584d771
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 11:10:28 2020 +0900
+
+    Add a notion of an incomplete struct type
+
+commit 79632219d0991aae83e1de3c56df7d664205c2b6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 14 11:00:05 2019 +0900
+
+    Decay an array to a pointer in the func param context
+
+commit 29ed294906ebc271c32a755e1aefc360df4d3863
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 13 21:03:20 2019 +0900
+
+    Add a notion of an incomplete array type
+
+commit f30f78175c1fd50c8cdd132ca804573ae0d18453
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:22:11 2020 +0900
+
+    Add && and ||
+
+commit 86440068b43d6f9c93fdb07c1c2279cbab579e73
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:19:35 2020 +0900
+
+    Add &, |, ^, &=, |= and ^=
+
+commit daa739817c58baa8dcd0c23bb403d27d5907abfb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:18:57 2020 +0900
+
+    Add % and %=
+
+commit 46a96d6862e4c1317ff48df69391fd98a1ae5e3d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 13 19:41:11 2019 +0900
+
+    Add ~ operator
+
+commit 6b88bcb306ef80b65d7f99c081ba83283b4ffac5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 13 19:31:04 2019 +0900
+
+    Add ! operator
+
+commit 7df934d2b63727d67d1c054975893930fa6aff44
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 13 18:39:56 2019 +0900
+
+    Add hexadecimal, octal and binary number literals
+
+commit e8ca48cf41f5f3113cadfb23acfedad7b9fa2e63
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Apr 13 21:44:21 2020 +0900
+
+    Add post ++ and --
+
+commit 47f19371f75db9029ea1b8b3783624fb7838d2db
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:18:26 2020 +0900
+
+    Add pre ++ and --
+
+commit 01a94c04aa2b5a95ac4038bd0d6fd5334fcbf882
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:17:30 2020 +0900
+
+    Add +=, -=, *= and /=
+
+commit a4fea2ba3edeb8ab5a0812a09f14c2a771aa196c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 22:53:26 2019 +0900
+
+    Allow for-loops to define local variables
+
+commit 736232f3d672dae9a1ddae800909204c17fbe37c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:25:15 2020 +0900
+
+    Support file-scope functions
+
+commit 48ba2656fecc646ec4eb7f943fa94b02ed9725c7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 19:59:27 2019 +0900
+
+    Add enum
+
+commit aa0accc75e9358d313fef0a6d4005103e2ce25f5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 16:27:43 2019 +0900
+
+    Add character literal
+
+commit 44bba965cbe3827be2b68651e541b33fa040bb72
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 28 22:07:54 2020 +0900
+
+    Add _Bool type
+    
+    _Bool isn't just a 1-bit integer because when you convert a value
+    to bool, the result is 1 if the original value is non-zero. This
+    is contrary to the other small integral types, e.g. char, as you
+    can see below:
+    
+      char x  = 256; // x is 0
+      _Bool y = 256; // y is 1
+
+commit fdc80bc6b5faa058b88d838332c71b7101712896
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Mar 22 18:43:16 2020 +0900
+
+    Handle function argument type conversion
+
+commit 818352acc07d0a982076b4b49345b42be706f5e1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Apr 18 09:27:47 2020 +0900
+
+    Handle return type conversion
+
+commit 9e211cbf1d459babf035fd6b3407c2bd184cb639
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 21 17:16:28 2020 +0900
+
+    Report an error on undefined/undeclared functions
+
+commit 8b430a6c5fd6d33a637f2c615f8e5ec59e7be30e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 10:24:45 2020 +0900
+
+    Implement usual arithmetic conversion
+
+commit cfc4fa94c1eb17f37466571f74bbdfae03a6e11f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 16:06:14 2019 +0900
+
+    Add type cast
+
+commit cb81a379d9f7aef32fb1bbebd18f8618e1617a3f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 28 15:44:40 2020 +0900
+
+    Use 32 bit registers for char, short and int
+
+commit 67543ea113c5cc2b15881e2bbb85ffd44feaef1f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 15:04:35 2019 +0900
+
+    Make sizeof to accept not only an expression but also a typename
+    
+    Previously, chibicc's sizeof accepted only an expression, so you
+    couldn't write something like `sizeof(int)`. Now it accepts that.
+
+commit a6b82da1ae9eefa44dada0baa885c283823ad59a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:23:26 2020 +0900
+
+    Add typedef
+    
+    In the following example, `x` is defined as an alias for `int`.
+    
+      typedef x;
+    
+    Below is valid C code where the second `t` is a local variable
+    of type int having value 3.
+    
+      typedef int t;
+      t t = 3;
+
+commit f46370ef98adec5d3a840d69a6b34a03d80b0699
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Apr 20 21:53:23 2020 +0900
+
+    Add `long long` as an alias for `long`
+
+commit 287906abb85081b961e118bb80b30decb93fba6f
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 14:12:01 2019 +0900
+
+    Handle complex type declarations correctly
+    
+    chibicc can now read complex type declarations such as below.
+    
+      long x;
+      long int x;
+      int long x;
+      short x;
+      short int x;
+      int short x;
+      long long x;
+      long long int x;
+
+commit 8c3503bb94bd6b2d57e1f979d9fc1d84383b2961
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 11 10:18:55 2019 +0900
+
+    Add void type
+
+commit 74e3acc296d90d6d16ae70803196e967564fb16a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 11:45:29 2020 +0900
+
+    Add function declaration
+
+commit a817b23da3c6f39f22bc57c0a53169978d97d7fa
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 10 23:05:37 2019 +0900
+
+    Add nested type declarators
+
+commit 9d48eef58b964551350fe0c1f641a57f5da40529
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 6 08:10:01 2020 +0900
+
+    Add short type
+
+commit 43c2f0829f7d4ec3b96132b9964a778ff816b2eb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 21:51:00 2020 +0900
+
+    Add long type
+
+commit 5831edaab3eb6d56126c08f01f5639222602f7e5
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Sep 6 08:09:09 2020 +0900
+
+    Change size of int from 8 to 4
+
+commit bef05432c9d3289636ed1d360ca9b863a0698dc7
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Apr 18 01:05:18 2020 +0900
+
+    Add struct assignment
+
+commit 11e3841832697c8ba4a1d68f5daa05045f70a716
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Apr 2 21:54:47 2020 +0900
+
+    Add union
+
+commit f0a018a7d6f5e3847d7e66e324c5f71a55c8b5ef
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:16:40 2020 +0900
+
+    Add -> operator
+
+commit e1e831ea3ee46ed7d4c975822f418d60d3050e1b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 10:43:02 2020 +0900
+
+    Support struct tags
+
+commit dfec1157b41bb86c8cb66eee0b0cbdb9dcccb6f4
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Aug 9 00:10:31 2019 +0900
+
+    Align local variables
+
+commit 9443e4b8bc587b670f9b448b03842530cd355760
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 30 17:21:54 2020 +0900
+
+    Align struct members
+
+commit f814033d04c4cefdbcf8174d65011d484d69303c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 8 22:43:58 2019 +0900
+
+    Add struct
+
+commit e6307ad374eeecd6474286b1b6fda5b3dda89d9a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 12 10:29:17 2019 +0900
+
+    Add comma operator
+    
+    This patch allows writing a comma expression on the left-hand side
+    of an assignment expression. This is called the "generalized lvalue"
+    which is a deprecated GCC language extension. I'm implementing it
+    anyway because it's useful to implement other features.
+
+commit 1c91d1943a8ee07034224dd950412c3c87ef3276
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Apr 20 22:15:09 2020 +0900
+
+    Emit .file and .loc assembler directives
+    
+    With these directives, gdb can print out an error location when
+    a compiled program crashes.
+
+commit 6647ad9b843768968db0a331ff7077904c6f58ee
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Apr 20 22:23:11 2020 +0900
+
+    Precompute line number for each token
+    
+    No functionality change
+
+commit cd832a311e56bda981c9c957ba45f1bc1f6cc737
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 19:03:01 2020 +0900
+
+    Rewrite tests in shell script in C
+
+commit ca8b2434c97fc37c14eddcb3a4e831d030ebb041
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 18:00:26 2020 +0900
+
+    Handle block scope
+
+commit 6c0a42926a10ea5abc781c9db89b105e007512b1
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 7 08:56:28 2019 +0900
+
+    Add line and block comments
+
+commit a0388bada4016bc0c3be6154c159faf80ce18d01
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri May 8 20:44:25 2020 +0900
+
+    Add -o and --help options
+
+commit 7b8528f71c78a01e8ff41a76a83a320d1ef80e93
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 22:00:02 2020 +0900
+
+    Refactor -- no functionality change
+
+commit d9ea59757e2710e34f105e98230f30f578e0e662
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 7 08:30:06 2019 +0900
+
+    Read code from a file instead of argv[1]
+
+commit 9dae23461eb6250865f4ee727a0e727a6a4e03ba
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Aug 7 08:05:18 2019 +0900
+
+    [GNU] Add statement expression
+    
+    This is a GNU C extension but will be useful for writing tests.
+
+commit c2cc1d3c4500caa34da5e68eb62b7474caf96fe2
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:14:14 2020 +0900
+
+    Add \x<hexadecimal-sequence>
+
+commit 699d2b7e3f4ea4ba6ec2d5080f87e243989a5835
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Apr 6 08:49:00 2020 +0900
+
+    Add \<octal-sequence>
+
+commit ad7749f2fad87a4b1df644d4e1c345b3f87d386d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 6 22:36:19 2019 +0900
+
+    Add \a, \b, \t, \n \v, \f, \r and \e
+
+commit 35a0bcd366163168bf3337975130f62fc1c30235
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Oct 8 14:30:04 2020 +0900
+
+    Refactoring: Add a utility function
+
+commit 4cedda2dbeca6bd81d2bd00032f7cff46e0a985e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 12:49:08 2020 +0900
+
+    Add string literal
+
+commit be38d63d1b9cd236ef3ec884eedad8112bb6e6f9
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Aug 27 21:04:17 2020 +0900
+
+    Add char type
+
+commit a4d3223a7215712b86076fad8aaf179d8f768b14
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 5 08:43:21 2020 +0900
+
+    Add global variables
+
+commit 0b7663481d0513067e0c0af04765b8578ae2a498
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 17:58:53 2020 +0900
+
+    Merge Function with Var
+    
+    No functional change
+
+commit 3e55cafef80f0fc9d74bb06ea174de4b53e2ef94
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 6 18:44:53 2019 +0900
+
+    Add sizeof
+
+commit 648646bba704745274fcd4fef3b7029c7f7e0fcd
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Tue Aug 6 18:14:53 2019 +0900
+
+    Add [] operator
+
+commit 3ce1b2d067164f754dcb4216c193dc98e164b3ce
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 5 23:56:37 2019 +0900
+
+    Add arrays of arrays
+
+commit 8b6395d0f2be4024bd7e7921157a6496951eb162
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 10:15:32 2020 +0900
+
+    Add one dimensional arrays
+
+commit aacc0cfec24e0aef1e884ac8b657e182a33a7b1c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 13:39:48 2020 +0900
+
+    Support function definition up to 6 parameters
+
+commit 6cb4220f339e7d2a894e44b61c90c576a482914b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 19:01:33 2020 +0900
+
+    Support zero-arity function definition
+
+commit 964b1d2a0e3e46882743f16703cb12b51e724179
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 4 19:03:46 2019 +0900
+
+    Support function call with up to 6 arguments
+
+commit 30a39926272a8341c52018654ca18d2c86ba662b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 4 18:25:20 2019 +0900
+
+    Support zero-arity function calls
+
+commit b4e82cf7ce1cbfff8dd30f20fdad73fd3f1d5ccb
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu Sep 3 15:43:36 2020 +0900
+
+    Add keyword "int" and make variable definition mandatory
+
+commit a6bc4ab101c20b6398fd6bbfe124665bb7db5d25
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 13:39:06 2020 +0900
+
+    Make pointer arithmetic work
+
+commit 863e2b8de25fdf43a4a63b93d0f57718e9edaa47
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Mon Aug 5 21:12:44 2019 +0900
+
+    Add unary & and *
+
+commit 3d8627719be00e39070eaca0ee5b599f2a877c5c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 11:23:04 2020 +0900
+
+    Add a representative node to each Node to improve error messages
+
+commit 5b142b1dcf6561df3c44a743965af3bd4e619112
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 4 18:07:31 2019 +0900
+
+    Add LICENSE and README.md
+
+commit 1f3eb34f637520b01e6b8cd10a9026d05036db6d
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 4 17:24:03 2019 +0900
+
+    Add "while" statement
+
+commit f5d480f139592cc2670c2b05076c39b2fd6fe9b3
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sun Aug 4 17:35:53 2019 +0900
+
+    Add "for" statement
+
+commit 72b841508f562c65b427a502fe6b270c3717319b
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 12:47:09 2020 +0900
+
+    Add "if" statement
+
+commit ff8912c68e877744f8b15070e098af786e7bd296
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Thu May 14 11:05:01 2020 +0900
+
+    Add null statement
+
+commit 18ac283a5d19c19f1e1a7020a50fe34c2160a0f8
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Fri Sep 4 13:38:41 2020 +0900
+
+    Add { ... }
+
+commit 6cc1c1f0643ce0f1af0857e024a0a438ddb45853
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:12:57 2020 +0900
+
+    Add "return" statement
+
+commit 482c26b536f8e5c998af6210470cd3d97a47ee9a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:12:19 2020 +0900
+
+    Support multi-letter local variables
+
+commit 1f9f3adf324af1432a380b41c7690834e649e346
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 08:59:56 2020 +0900
+
+    Support single-letter local variables
+
+commit 76cae0ad05b6ba3e3e927b2b749ccddda23f0c51
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Sep 26 08:50:44 2020 +0900
+
+    Accept multiple statements separated by semicolons
+
+commit 725badfb494544b7c7f1d4c4690b9bc033c6d051
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Wed Oct 7 20:11:16 2020 +0900
+
+    Split main.c into multiple small files
+
+commit 25b4b85b887c643e337a9fbcd1b0220b413952bf
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 16:15:23 2019 +0900
+
+    Add ==, !=, <= and >= operators
+
+commit bf9ab52860c1cbbeeca40df515468f42300ff429
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 15:41:40 2019 +0900
+
+    Add unary plus and minus
+
+commit 84cfcaf98f3d19c8f0f316e22a61725ad201f0f6
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 15:36:43 2019 +0900
+
+    Add *, / and ()
+
+commit cc5a6d978144bda90220bd10866c4fd908d07546
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 15:02:08 2019 +0900
+
+    Improve error message
+    
+    Now, chibicc can print out an error message with an error location
+    like this:
+    
+      $ ./chibicc 1+foo
+      1+foo
+        ^ expected a number
+
+commit a1ab0ff26f23c82f15180051204eeb6279747c9a
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 12:36:06 2019 +0900
+
+    Add a tokenizer to allow space characters between tokens
+
+commit bf7081fba7d8c6b1cd8a12eb329697a5481c604e
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 12:20:08 2019 +0900
+
+    Add + and - operators
+
+commit 0522e2d77e3ab82d3b80a5be8dbbdc8d4180561c
+Author: Rui Ueyama <ruiu@cs.stanford.edu>
+Date:   Sat Aug 3 11:29:50 2019 +0900
+
+    Compile an integer to an exectuable that exits with the given number
